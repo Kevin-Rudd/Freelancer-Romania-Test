@@ -1056,7 +1056,7 @@ module.exports = function PassengerTrainPlugin(controller) {
 
     contract.Metadata.ScenePath = "assembly:/_pro/scenes/missions/trapped/scene_lynx_peacock.entity"
     controller.addMission(contract)
-    controller.missionsInLocations["LOCATION_TRAPPED_WOLVERINE"].push(contract.Metadata.Id)
+    controller.missionsInLocation["h3"]["LOCATION_TRAPPED_WOLVERINE"].push("a3e19d55-64a6-4282-bb3c-d18c3f3e6e28")
 
     controller.masteryService.getMasteryPackage("LOCATION_PARENT_TRAPPED", "h3").Drops.push(
         {

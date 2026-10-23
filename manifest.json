@@ -87,12 +87,12 @@
 		{
 			"runtimeID": "00FBD4C2124B1A13",
 			"comment": "Randomised Outfit part",
-			"toChunk": 8
+			"toChunk": 7
 		},
 		{
 			"runtimeID": "005BFAAC7C16848A",
 			"comment": "Randomised Outfit part",
-			"toChunk": 8
+			"toChunk": 7
 		},
 		{
 			"runtimeID": "00473B9CCD4153DC",
@@ -157,7 +157,7 @@
 		{
 			"runtimeID": "00F1DFDC1256EC75",
 			"comment": "Russian Guard Charset",
-			"toChunk": 8
+			"toChunk": 7
 		},
 		{
 			"runtimeID": "00BE95669226F7FC",
@@ -211,10 +211,12 @@
 		{
 			"runtimeID": "003BB10D1CDD9055,00E5773A4FA77965",
 			"comment": "it was nothing"
+		},
+		{
+			"runtimeID": "009CBEED5F4F30E1,0001C5B506B4C780,00BC9EBD24C2D439,004FDC6627929DBA",
+			"comment": "Chunk 8 crap",
+			"toChunk": 1
 		}
-	],
-	"scripts": [
-		"scripts/CopyTrain.ts"
 	],
 	"options": [
 		{
@@ -513,17 +515,17 @@
 	"packagedefinition": [
 		{
 			"type": "entity",
-			"partition": "legacy",
+			"partition": "trapped",
 			"path": "[assembly:/_pro/scenes/missions/trapped/scene_lynx.entity].entitytemplate"
 		},
 		{
 			"type": "entity",
-			"partition": "legacy",
+			"partition": "trapped",
 			"path": "[assembly:/_pro/scenes/missions/trapped/scene_lynx_peacock.entity].entitytemplate"
 		},
 		{
 			"type": "entity",
-			"partition": "legacy",
+			"partition": "trapped",
 			"path": "[assembly:/_pro/scenes/missions/trapped/passenger_train.brick].entitytype"
 		}
 	],
