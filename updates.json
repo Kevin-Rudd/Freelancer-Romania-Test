@@ -1,5 +1,5 @@
 {
-    "version": "1.0.0",
-    "changelog": "Mod is no longer in beta due to crashes being drastically reduced finally.\n- Significantly reduces amount of crashes by removing ~20 doors (Don't ask me why the game cares about this)\n- Music should no longer suddenly change when you step between carriages briefly\n- Imports Mads Mikkelsen voiceset from AOM\n- Slight furniture/prop changes (New couch and closet in office area, removed some luggage blocking seats)\n- Fixes Constant carriage doors clipping through wall\n- Adds more bodydumping windows to first two carriages\n- Fixes a bathroom mirror apparently (did it over half a year ago)",
-    "url": "https://github.com/Kevin-Rudd/Freelancer-Romania-Test/releases/download/1.0.0/Passenger.Train.1.0.0.zip"
+    "version": "1.1.0",
+    "changelog": "- Rebases mod to chunk7 now shared slots no longer required for Freelancer\n- NPCs no longer hear through walls of new carriage, thanks to pathfinding generation improvements (AtomicForce)\n- Fix back of train ledge (again)",
+    "url": "https://github.com/Kevin-Rudd/Freelancer-Romania-Test/releases/download/1.1.0/Passenger.Train.1.1.0.zip"
 }
