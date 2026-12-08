@@ -9,7 +9,7 @@
         "Description": "UI_CONTRACT_LYNX_BRIEFING",
         "ScenePath": "assembly:/_pro/scenes/missions/trapped/scene_lynx.entity",
         "TileImage": "images/ruddy/lynx.jpg",
-        "Location": "LOCATION_TRAPPED_WOLVERINE",
+        "Location": "LOCATION_TRAPPED_LYNX",
         "IsPublished": true,
         "LastUpdate": "2015-04-13T09:17:05.987Z",
         "CreationTimestamp": "2015-03-25T13:08:00.173Z",

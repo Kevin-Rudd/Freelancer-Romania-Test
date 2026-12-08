@@ -1,5 +1,40 @@
 {
-    "STARTING_LOCATION_TRAPPED_LYNX_PASSENGER_SEATS": {
+   "LOCATION_TRAPPED_LYNX": {
+		"Guid": "ea59fe4e-9aed-4667-b59f-695c7e33bf40",
+		"Type": "location",
+		"Subtype": "sublocation",
+		"RMTPrice": -1,
+		"GamePrice": -1,
+		"IsPurchasable": false,
+		"IsPublished": true,
+		"IsDroppable": false,
+		"Capabilities": [],
+		"Qualities": {},
+		"Properties": {
+			"ParentLocation": "LOCATION_PARENT_TRAPPED",
+			"Icon": "images/locations/LOCATION_TRAPPED/trapped_tile.jpg",
+			"LockedIcon": "images/locations/LOCATION_TRAPPED/trapped_tile_unreleased.jpg",
+			"DlcImage": "images/livetile/dlc/tile_hitman3.jpg",
+			"DlcName": "GAME_STORE_METADATA_S3_GAME_TITLE",
+			"IsLocked": false,
+			"UpcomingContent": false,
+			"UpcomingKey": "UI_MENU_LIVETILE_CONTENT_UPCOMING_HEADLINE",
+			"Background": "images/ruddy/background_lynx.jpg",
+			"Order": 230,
+			"LimitedLoadout": false,
+			"ProgressionKey": "LOCATION_TRAPPED",
+			"Season": 1,
+			"CreateContractId": "964fd95c-789c-412c-bff5-17d276a92841",
+			"HideProgression": false,
+			"RequiredResources": [
+				"[assembly:/_pro/scenes/missions/trapped/scene_lynx.entity].entitytemplate"
+			],
+			"Entitlements": [
+				"LOCATION_TRAPPED"
+			]
+		},
+		"DisplayNameLocKey": "UI_CONTRACT_LYNX_TITLE"
+	}, "STARTING_LOCATION_TRAPPED_LYNX_PASSENGER_SEATS": {
         "Guid": "8dfb3310-ad93-480d-8d29-c54635b2d20c",
         "Type": "access",
         "Subtype": "startinglocation",

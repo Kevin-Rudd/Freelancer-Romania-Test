@@ -253,6 +253,9 @@
 	"localisation": {
 		"english": {
 			"UI_CONTRACT_LYNX_TITLE": "Express Delivery",
+			"UI_LOCATION_TRAPPED_LYNX_TITLE": "Express Delivery",
+			"UI_LOCATION_TRAPPED_LYNX_COUNTRY": "Romania",
+			"UI_LOCATION_TRAPPED_LYNX_CITY": "Carpathian Mountains",
 			"ui_starting_location_lynx_seats_name": "Passenger Seats",
 			"ui_starting_location_lynx_seats_desc": "47 has boarded the train and has taken a seat at the back of the train.",
 			"ui_starting_location_lynx_bar_desc": "47 has boarded the train and is having a drink at the bar.",
@@ -282,6 +285,9 @@
 			},
 		"french": {
 			"UI_CONTRACT_LYNX_TITLE": "Livraison Express",
+			"UI_LOCATION_TRAPPED_LYNX_TITLE": "Express Delivery",
+			"UI_LOCATION_TRAPPED_LYNX_COUNTRY": "Romania",
+			"UI_LOCATION_TRAPPED_LYNX_CITY": "Carpathian Mountains",
 			"ui_starting_location_lynx_seats_name": "Siège de passager",
 			"ui_starting_location_lynx_seats_desc": "47 has boarded the train and has taken a seat at the back of the train.",
 			"ui_starting_location_lynx_bar_desc": "47 has boarded the train and is having a drink at the bar.",
@@ -311,6 +317,9 @@
 		},
 		"italian": {
 			"UI_CONTRACT_LYNX_TITLE": "Consegna Express",
+			"UI_LOCATION_TRAPPED_LYNX_TITLE": "Express Delivery",
+			"UI_LOCATION_TRAPPED_LYNX_COUNTRY": "Romania",
+			"UI_LOCATION_TRAPPED_LYNX_CITY": "Carpathian Mountains",
 			"ui_starting_location_lynx_seats_name": "Posti Passeggeri",
 			"ui_starting_location_lynx_seats_desc": "47 has boarded the train and has taken a seat at the back of the train.",
 			"ui_starting_location_lynx_bar_desc": "47 has boarded the train and is having a drink at the bar.",
@@ -340,6 +349,9 @@
 		},
 		"german": {
 			"UI_CONTRACT_LYNX_TITLE": "Express-Lieferung",
+			"UI_LOCATION_TRAPPED_LYNX_TITLE": "Express Delivery",
+			"UI_LOCATION_TRAPPED_LYNX_COUNTRY": "Romania",
+			"UI_LOCATION_TRAPPED_LYNX_CITY": "Carpathian Mountains",
 			"ui_starting_location_lynx_seats_name": "Passagiersitze",
 			"ui_starting_location_lynx_seats_desc": "47 has boarded the train and has taken a seat at the back of the train.",
 			"ui_starting_location_lynx_bar_desc": "47 has boarded the train and is having a drink at the bar.",
@@ -369,6 +381,9 @@
 		},
 		"spanish": {
 			"UI_CONTRACT_LYNX_TITLE": "Entrega Urgente",
+			"UI_LOCATION_TRAPPED_LYNX_TITLE": "Express Delivery",
+			"UI_LOCATION_TRAPPED_LYNX_COUNTRY": "Romania",
+			"UI_LOCATION_TRAPPED_LYNX_CITY": "Carpathian Mountains",
 			"ui_starting_location_lynx_seats_name": "Asientos de pasajeros",
 			"ui_starting_location_lynx_seats_desc": "47 has boarded the train and has taken a seat at the back of the train.",
 			"ui_starting_location_lynx_bar_desc": "47 has boarded the train and is having a drink at the bar.",
@@ -398,6 +413,9 @@
 		},
 		"russian": {
 			"UI_CONTRACT_LYNX_TITLE": "Экспресс-Доставка",
+			"UI_LOCATION_TRAPPED_LYNX_TITLE": "Express Delivery",
+			"UI_LOCATION_TRAPPED_LYNX_COUNTRY": "Romania",
+			"UI_LOCATION_TRAPPED_LYNX_CITY": "Carpathian Mountains",
 "ui_starting_location_lynx_seats_name": "Пассажирские Сиденья",
 "ui_starting_location_lynx_seats_desc": "47-й сел на поезд и занял место в задней части поезда.",
 "ui_starting_location_lynx_bar_desc": "47-й сел на поезд и отдыхает в баре.",
@@ -425,6 +443,9 @@
 },
 		"chineseSimplified": {
 			"UI_CONTRACT_LYNX_TITLE": "Express Delivery",
+			"UI_LOCATION_TRAPPED_LYNX_TITLE": "Express Delivery",
+			"UI_LOCATION_TRAPPED_LYNX_COUNTRY": "Romania",
+			"UI_LOCATION_TRAPPED_LYNX_CITY": "Carpathian Mountains",
 			"ui_starting_location_lynx_seats_name": "Passenger Seats",
 			"ui_starting_location_lynx_seats_desc": "47 has boarded the train and has taken a seat at the back of the train.",
 			"ui_starting_location_lynx_bar_desc": "47 has boarded the train and is having a drink at the bar.",
@@ -452,6 +473,9 @@
 		},
 		"chineseTraditional": {
 			"UI_CONTRACT_LYNX_TITLE": "Express Delivery",
+			"UI_LOCATION_TRAPPED_LYNX_TITLE": "Express Delivery",
+			"UI_LOCATION_TRAPPED_LYNX_COUNTRY": "Romania",
+			"UI_LOCATION_TRAPPED_LYNX_CITY": "Carpathian Mountains",
 			"ui_starting_location_lynx_seats_name": "Passenger Seats",
 			"ui_starting_location_lynx_seats_desc": "47 has boarded the train and has taken a seat at the back of the train.",
 			"ui_starting_location_lynx_bar_desc": "47 has boarded the train and is having a drink at the bar.",
@@ -479,6 +503,9 @@
 		},
 		"japanese": {
 			"UI_CONTRACT_LYNX_TITLE": "速達便",
+			"UI_LOCATION_TRAPPED_LYNX_TITLE": "Express Delivery",
+			"UI_LOCATION_TRAPPED_LYNX_COUNTRY": "Romania",
+			"UI_LOCATION_TRAPPED_LYNX_CITY": "Carpathian Mountains",
 			"ui_starting_location_lynx_seats_name": "助手席",
 			"ui_starting_location_lynx_seats_desc": "47 has boarded the train and has taken a seat at the back of the train.",
 			"ui_starting_location_lynx_bar_desc": "47 has boarded the train and is having a drink at the bar.",
