@@ -1,5 +1,5 @@
 {
-	"version": "1.1.0",
+	"version": "1.2.0",
 	"id": "KevinRudd.PassengerTrain",
 	"name": "Passenger Train",
 	"contentFolders": [
@@ -21,6 +21,7 @@
 	],
 	"updateCheck": "https://raw.githubusercontent.com/Kevin-Rudd/Freelancer-Romania-Test/main/updates.json",
 	"dependencies": [
+		"00F93194DD057418",
 		"002BF35A526696D2",
 		"00760A6102503E67",
 		"00C1253FE9B34540",
@@ -48,6 +49,10 @@
 		{
 			"runtimeID": "00C9FDC130E919B1",
 			"comment": "Female seated Wine Act",
+			"toChunk": 1
+		},{
+			"runtimeID": "009CD9EDD359AA49",
+			"comment": "Setpiece_Hips_Stand_CleanSurface",
 			"toChunk": 1
 		},
 		"00242C242970B323",
