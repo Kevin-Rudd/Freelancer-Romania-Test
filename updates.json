@@ -1,5 +1,5 @@
 {
-    "version": "1.1.0",
-    "changelog": "- Rebases mod to chunk7 now shared slots no longer required for Freelancer\n- NPCs no longer hear through walls of new carriage, thanks to pathfinding generation improvements (AtomicForce)\n- Fix back of train ledge (again)",
-    "url": "https://github.com/Kevin-Rudd/Freelancer-Romania-Test/releases/download/1.1.0/Passenger.Train.1.1.0.zip"
+    "version": "1.2.0",
+    "changelog": "- Map screen with (Partly working) Area Discovered logic (Peacock)\n- New sublocation for Passenger Train, with different default suit\n- Peacock: Removes warning message from command window (Thanks Luka), Mastery system actually works instead of everything unlocked by default, Extends Romania Mastery to 8 so you have to unlock more, 5x new challenges\n- Fix safe not spawning on loaded saves\n- 7x new blend in spots\n- Tweaks two ladies positions in vending machine room\n- Laundry to ‘freezer room’ door now opens in both directions\n- Imports logic for NPCs to greet each other (untested)",
+    "url": "https://github.com/Kevin-Rudd/Freelancer-Romania-Test/releases/download/1.2.0/Passenger.Train.1.2.0.zip"
 }
