@@ -261,7 +261,7 @@
 			"ui_starting_location_lynx_bar_desc": "47 has boarded the train and is having a drink at the bar.",
 			"ui_starting_location_lynx_office_desc": "47 has boarded the train and made his way to the office.",
 			"ui_agencypickup_lynx_laundryroom_desc": "A contact can stash a briefcase containing a large item in the laundry carriage.",
-			"ui_agencypickup_lynx_janitorroom_desc": "A contact can stash a small item in the maintenance room, located in the third carriage.",
+			"ui_agencypickup_lynx_janitorroom_desc": "A contact can stash a small item in the maintenance room, located near the restaurant carriage.",
 			"UI_LYNX_OUTFIT_STAFF_MEMBER": "Staff Member",
 			"UI_LYNX_OBJ_DESC": "Retrieve the Interpol Agent's USB drive",
 			"UI_LYNX_TARGET_OBJ": "Neutralize The Buyer",
@@ -280,8 +280,10 @@
 			"UI_CHALLENGES_LYNX_MEETING_NAME": "Dude, Where's My Mission Story?",
 			"UI_CHALLENGES_LYNX_CLUELESS_NAME": "Clueless",
 			"UI_CHALLENGES_LYNX_CLUELESS_DESC": "Neutralise the target without finding the Interpol agent's clue",
-			"UI_CHALLENGES_LYNX_DIAMONDS_NAME": "Finder's Fee",
-			"UI_CHALLENGES_LYNX_DIAMONDS_DESC": "Complete the mission with the target's payment"
+			"UI_CHALLENGES_LYNX_DIAMONDS_NAME": "Double Fee",
+			"UI_CHALLENGES_LYNX_DIAMONDS_DESC": "Complete the mission with the target's payment",
+			"UI_CHALLENGES_LYNX_AREA_DISCOVERED_NAME": "Discover the Train",
+			"UI_CHALLENGES_LYNX_AREA_DISCOVERED_DESC": "Reveal all undiscovered areas on the train."
 			},
 		"french": {
 			"UI_CONTRACT_LYNX_TITLE": "Livraison Express",
@@ -293,7 +295,7 @@
 			"ui_starting_location_lynx_bar_desc": "47 has boarded the train and is having a drink at the bar.",
 			"ui_starting_location_lynx_office_desc": "47 has boarded the train and made his way to the office.",
 			"ui_agencypickup_lynx_laundryroom_desc": "A contact can stash a briefcase containing a large item in the laundry carriage.",
-			"ui_agencypickup_lynx_janitorroom_desc": "A contact can stash a small item in the maintenance room, located in the third carriage.",
+			"ui_agencypickup_lynx_janitorroom_desc": "A contact can stash a small item in the maintenance room, located near the restaurant carriage.",
 			"UI_LYNX_OUTFIT_STAFF_MEMBER": "Membre du personnel",
 			"UI_LYNX_OBJ_DESC": "Récupérer la clé USB de l'agent d'Interpol",
 			"UI_LYNX_TARGET_OBJ": "Neutraliser l'acheteur",
@@ -312,8 +314,10 @@
 			"UI_CHALLENGES_LYNX_MEETING_NAME": "Dude, Where's My Mission Story?",
 			"UI_CHALLENGES_LYNX_CLUELESS_NAME": "Clueless",
 			"UI_CHALLENGES_LYNX_CLUELESS_DESC": "Neutralise the target without finding the Interpol agent's clue",
-			"UI_CHALLENGES_LYNX_DIAMONDS_NAME": "Finder's Fee",
-			"UI_CHALLENGES_LYNX_DIAMONDS_DESC": "Complete the mission with the target's payment"
+			"UI_CHALLENGES_LYNX_DIAMONDS_NAME": "Double Fee",
+			"UI_CHALLENGES_LYNX_DIAMONDS_DESC": "Complete the mission with the target's payment",
+			"UI_CHALLENGES_LYNX_AREA_DISCOVERED_NAME": "Discover the Train",
+			"UI_CHALLENGES_LYNX_AREA_DISCOVERED_DESC": "Reveal all undiscovered areas on the train."
 		},
 		"italian": {
 			"UI_CONTRACT_LYNX_TITLE": "Consegna Express",
@@ -325,7 +329,7 @@
 			"ui_starting_location_lynx_bar_desc": "47 has boarded the train and is having a drink at the bar.",
 			"ui_starting_location_lynx_office_desc": "47 has boarded the train and made his way to the office.",
 			"ui_agencypickup_lynx_laundryroom_desc": "A contact can stash a briefcase containing a large item in the laundry carriage.",
-			"ui_agencypickup_lynx_janitorroom_desc": "A contact can stash a small item in the maintenance room, located in the third carriage.",
+			"ui_agencypickup_lynx_janitorroom_desc": "A contact can stash a small item in the maintenance room, located near the restaurant carriage.",
 			"UI_LYNX_OUTFIT_STAFF_MEMBER": "Membro del personale",
 			"UI_LYNX_OBJ_DESC": "Recuperare l'unità USB dell'Interpol Agent",
 			"UI_LYNX_TARGET_OBJ": "Neutralizzare l'Acquirente",
@@ -344,8 +348,10 @@
 			"UI_CHALLENGES_LYNX_MEETING_NAME": "Dude, Where's My Mission Story?",
 			"UI_CHALLENGES_LYNX_CLUELESS_NAME": "Clueless",
 			"UI_CHALLENGES_LYNX_CLUELESS_DESC": "Neutralise the target without finding the Interpol agent's clue",
-			"UI_CHALLENGES_LYNX_DIAMONDS_NAME": "Finder's Fee",
-			"UI_CHALLENGES_LYNX_DIAMONDS_DESC": "Complete the mission with the target's payment"
+			"UI_CHALLENGES_LYNX_DIAMONDS_NAME": "Double Fee",
+			"UI_CHALLENGES_LYNX_DIAMONDS_DESC": "Complete the mission with the target's payment",
+			"UI_CHALLENGES_LYNX_AREA_DISCOVERED_NAME": "Discover the Train",
+			"UI_CHALLENGES_LYNX_AREA_DISCOVERED_DESC": "Reveal all undiscovered areas on the train."
 		},
 		"german": {
 			"UI_CONTRACT_LYNX_TITLE": "Express-Lieferung",
@@ -357,7 +363,7 @@
 			"ui_starting_location_lynx_bar_desc": "47 has boarded the train and is having a drink at the bar.",
 			"ui_starting_location_lynx_office_desc": "47 has boarded the train and made his way to the office.",
 			"ui_agencypickup_lynx_laundryroom_desc": "A contact can stash a briefcase containing a large item in the laundry carriage.",
-			"ui_agencypickup_lynx_janitorroom_desc": "A contact can stash a small item in the maintenance room, located in the third carriage.",
+			"ui_agencypickup_lynx_janitorroom_desc": "A contact can stash a small item in the maintenance room, located near the restaurant carriage.",
 			"UI_LYNX_OUTFIT_STAFF_MEMBER": "Mitarbeiter",
 			"UI_LYNX_OBJ_DESC": "Abrufen des USB-Laufwerks des Interpol-Agenten",
 			"UI_LYNX_TARGET_OBJ": "Neutralisieren den Käufer",
@@ -376,8 +382,10 @@
 			"UI_CHALLENGES_LYNX_MEETING_NAME": "Dude, Where's My Mission Story?",
 			"UI_CHALLENGES_LYNX_CLUELESS_NAME": "Clueless",
 			"UI_CHALLENGES_LYNX_CLUELESS_DESC": "Neutralise the target without finding the Interpol agent's clue",
-			"UI_CHALLENGES_LYNX_DIAMONDS_NAME": "Finder's Fee",
-			"UI_CHALLENGES_LYNX_DIAMONDS_DESC": "Complete the mission with the target's payment"
+			"UI_CHALLENGES_LYNX_DIAMONDS_NAME": "Double Fee",
+			"UI_CHALLENGES_LYNX_DIAMONDS_DESC": "Complete the mission with the target's payment",
+			"UI_CHALLENGES_LYNX_AREA_DISCOVERED_NAME": "Discover the Train",
+			"UI_CHALLENGES_LYNX_AREA_DISCOVERED_DESC": "Reveal all undiscovered areas on the train."
 		},
 		"spanish": {
 			"UI_CONTRACT_LYNX_TITLE": "Entrega Urgente",
@@ -389,7 +397,7 @@
 			"ui_starting_location_lynx_bar_desc": "47 has boarded the train and is having a drink at the bar.",
 			"ui_starting_location_lynx_office_desc": "47 has boarded the train and made his way to the office.",
 			"ui_agencypickup_lynx_laundryroom_desc": "A contact can stash a briefcase containing a large item in the laundry carriage.",
-			"ui_agencypickup_lynx_janitorroom_desc": "A contact can stash a small item in the maintenance room, located in the third carriage.",
+			"ui_agencypickup_lynx_janitorroom_desc": "A contact can stash a small item in the maintenance room, located near the restaurant carriage.",
 			"UI_LYNX_OUTFIT_STAFF_MEMBER": "Miembro del personal",
 			"UI_LYNX_OBJ_DESC": "Recuperar la unidad USB del agente de Interpol",
 			"UI_LYNX_TARGET_OBJ": "Neutralizar al Comprador",
@@ -408,8 +416,10 @@
 			"UI_CHALLENGES_LYNX_MEETING_NAME": "Dude, Where's My Mission Story?",
 			"UI_CHALLENGES_LYNX_CLUELESS_NAME": "Clueless",
 			"UI_CHALLENGES_LYNX_CLUELESS_DESC": "Neutralise the target without finding the Interpol agent's clue",
-			"UI_CHALLENGES_LYNX_DIAMONDS_NAME": "Finder's Fee",
-			"UI_CHALLENGES_LYNX_DIAMONDS_DESC": "Complete the mission with the target's payment"
+			"UI_CHALLENGES_LYNX_DIAMONDS_NAME": "Double Fee",
+			"UI_CHALLENGES_LYNX_DIAMONDS_DESC": "Complete the mission with the target's payment",
+			"UI_CHALLENGES_LYNX_AREA_DISCOVERED_NAME": "Discover the Train",
+			"UI_CHALLENGES_LYNX_AREA_DISCOVERED_DESC": "Reveal all undiscovered areas on the train."
 		},
 		"russian": {
 			"UI_CONTRACT_LYNX_TITLE": "Экспресс-Доставка",
@@ -439,7 +449,9 @@
 "UI_CHALLENGES_LYNX_CLUELESS_NAME": "Вслепую",
 "UI_CHALLENGES_LYNX_CLUELESS_DESC": "Нейтрализуйте цель не обнаруживая данные агента Интерпола",
 "UI_CHALLENGES_LYNX_DIAMONDS_NAME": "Комиссионные",
-"UI_CHALLENGES_LYNX_DIAMONDS_DESC": "Выполните задание забрав при этом оплату цели"
+"UI_CHALLENGES_LYNX_DIAMONDS_DESC": "Выполните задание забрав при этом оплату цели",
+			"UI_CHALLENGES_LYNX_AREA_DISCOVERED_NAME": "Discover the Train",
+			"UI_CHALLENGES_LYNX_AREA_DISCOVERED_DESC": "Reveal all undiscovered areas on the train."
 },
 		"chineseSimplified": {
 			"UI_CONTRACT_LYNX_TITLE": "Express Delivery",
@@ -451,7 +463,7 @@
 			"ui_starting_location_lynx_bar_desc": "47 has boarded the train and is having a drink at the bar.",
 			"ui_starting_location_lynx_office_desc": "47 has boarded the train and made his way to the office.",
 			"ui_agencypickup_lynx_laundryroom_desc": "A contact can stash a briefcase containing a large item in the laundry carriage.",
-			"ui_agencypickup_lynx_janitorroom_desc": "A contact can stash a small item in the maintenance room, located in the third carriage.",
+			"ui_agencypickup_lynx_janitorroom_desc": "A contact can stash a small item in the maintenance room, located near the restaurant carriage.",
 			"UI_LYNX_OUTFIT_STAFF_MEMBER": "工作人员",
 			"UI_LYNX_OBJ_DESC": "Retrieve the Interpol Agent's USB drive",
 			"UI_LYNX_TARGET_TITLE": "Neutralize",
@@ -468,8 +480,10 @@
 			"UI_CHALLENGES_LYNX_MEETING_NAME": "Dude, Where's My Mission Story?",
 			"UI_CHALLENGES_LYNX_CLUELESS_NAME": "Clueless",
 			"UI_CHALLENGES_LYNX_CLUELESS_DESC": "Neutralise the target without finding the Interpol agent's clue",
-			"UI_CHALLENGES_LYNX_DIAMONDS_NAME": "Finder's Fee",
-			"UI_CHALLENGES_LYNX_DIAMONDS_DESC": "Complete the mission with the target's payment"
+			"UI_CHALLENGES_LYNX_DIAMONDS_NAME": "Double Fee",
+			"UI_CHALLENGES_LYNX_DIAMONDS_DESC": "Complete the mission with the target's payment",
+			"UI_CHALLENGES_LYNX_AREA_DISCOVERED_NAME": "Discover the Train",
+			"UI_CHALLENGES_LYNX_AREA_DISCOVERED_DESC": "Reveal all undiscovered areas on the train."
 		},
 		"chineseTraditional": {
 			"UI_CONTRACT_LYNX_TITLE": "Express Delivery",
@@ -481,7 +495,7 @@
 			"ui_starting_location_lynx_bar_desc": "47 has boarded the train and is having a drink at the bar.",
 			"ui_starting_location_lynx_office_desc": "47 has boarded the train and made his way to the office.",
 			"ui_agencypickup_lynx_laundryroom_desc": "A contact can stash a briefcase containing a large item in the laundry carriage.",
-			"ui_agencypickup_lynx_janitorroom_desc": "A contact can stash a small item in the maintenance room, located in the third carriage.",
+			"ui_agencypickup_lynx_janitorroom_desc": "A contact can stash a small item in the maintenance room, located near the restaurant carriage.",
 			"UI_LYNX_OUTFIT_STAFF_MEMBER": "員工成員",
 			"UI_LYNX_OBJ_DESC": "Retrieve the Interpol Agent's USB drive",
 			"UI_LYNX_TARGET_TITLE": "Neutralize",
@@ -498,8 +512,10 @@
 			"UI_CHALLENGES_LYNX_MEETING_NAME": "Dude, Where's My Mission Story?",
 			"UI_CHALLENGES_LYNX_CLUELESS_NAME": "Clueless",
 			"UI_CHALLENGES_LYNX_CLUELESS_DESC": "Neutralise the target without finding the Interpol agent's clue",
-			"UI_CHALLENGES_LYNX_DIAMONDS_NAME": "Finder's Fee",
-			"UI_CHALLENGES_LYNX_DIAMONDS_DESC": "Complete the mission with the target's payment"
+			"UI_CHALLENGES_LYNX_DIAMONDS_NAME": "Double Fee",
+			"UI_CHALLENGES_LYNX_DIAMONDS_DESC": "Complete the mission with the target's payment",
+			"UI_CHALLENGES_LYNX_AREA_DISCOVERED_NAME": "Discover the Train",
+			"UI_CHALLENGES_LYNX_AREA_DISCOVERED_DESC": "Reveal all undiscovered areas on the train."
 		},
 		"japanese": {
 			"UI_CONTRACT_LYNX_TITLE": "速達便",
@@ -511,7 +527,7 @@
 			"ui_starting_location_lynx_bar_desc": "47 has boarded the train and is having a drink at the bar.",
 			"ui_starting_location_lynx_office_desc": "47 has boarded the train and made his way to the office.",
 			"ui_agencypickup_lynx_laundryroom_desc": "A contact can stash a briefcase containing a large item in the laundry carriage.",
-			"ui_agencypickup_lynx_janitorroom_desc": "A contact can stash a small item in the maintenance room, located in the third carriage.",
+			"ui_agencypickup_lynx_janitorroom_desc": "A contact can stash a small item in the maintenance room, located near the restaurant carriage.",
 			"UI_LYNX_OUTFIT_STAFF_MEMBER": "スタッフメンバー",
 			"UI_LYNX_TARGET_OBJ": "買い手を無力化する",
 			"UI_LYNX_TARGET_OBJ_ELIMINATE": "買い手を排除する",
@@ -530,8 +546,10 @@
 			"UI_CHALLENGES_LYNX_MEETING_NAME": "Dude, Where's My Mission Story?",
 			"UI_CHALLENGES_LYNX_CLUELESS_NAME": "Clueless",
 			"UI_CHALLENGES_LYNX_CLUELESS_DESC": "Neutralise the target without finding the Interpol agent's clue",
-			"UI_CHALLENGES_LYNX_DIAMONDS_NAME": "Finder's Fee",
-			"UI_CHALLENGES_LYNX_DIAMONDS_DESC": "Complete the mission with the target's payment"
+			"UI_CHALLENGES_LYNX_DIAMONDS_NAME": "Double Fee",
+			"UI_CHALLENGES_LYNX_DIAMONDS_DESC": "Complete the mission with the target's payment",
+			"UI_CHALLENGES_LYNX_AREA_DISCOVERED_NAME": "Discover the Train",
+			"UI_CHALLENGES_LYNX_AREA_DISCOVERED_DESC": "Reveal all undiscovered areas on the train."
 		}
 	},
 	"localisedLines": {

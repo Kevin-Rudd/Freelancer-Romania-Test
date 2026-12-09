@@ -139,5 +139,41 @@
         "Image": "images/ruddy/lynx_newspaper.jpg",
         "Name_LOC": "ui_starting_location_lynx_seats_name",
         "Description": "ui_starting_location_lynx_seats_desc"
-    }
+    },"8df3b846-0df4-4150-a73c-3386e2224c80": {
+		"ID_": "8df3b846-0df4-4150-a73c-3386e2224c80",
+		"Name": "map_areadiscovered_hippo_bar",
+		"PersistentBoolId": "AD_LYNX_BAR"
+	},"8df3b846-0df4-4150-a73c-3386e2224c81": {
+		"ID_": "8df3b846-0df4-4150-a73c-3386e2224c81",
+		"Name": "map_areadiscovered_gecko_f0_kitchen",
+		"PersistentBoolId": "AD_LYNX_KITCHEN"
+	},"8df3b846-0df4-4150-a73c-3386e2224c82": {
+		"ID_": "8df3b846-0df4-4150-a73c-3386e2224c82",
+		"Name": "map_areadiscovered_tiger_laundryroom",
+		"PersistentBoolId": "AD_LYNX_LAUNDRY"
+	},"8df3b846-0df4-4150-a73c-3386e2224c83": {
+		"ID_": "8df3b846-0df4-4150-a73c-3386e2224c83",
+		"Name": "map_areadiscovered_gecko_f0_meeting_room",
+		"PersistentBoolId": "AD_LYNX_MEETING_ROOM"
+	},"8df3b846-0df4-4150-a73c-3386e2224c84": {
+		"ID_": "8df3b846-0df4-4150-a73c-3386e2224c84",
+		"Name": "map_areadiscovered_snowcrane_directorsoffice",
+		"PersistentBoolId": "AD_LYNX_OFFICE"
+	},"8df3b846-0df4-4150-a73c-3386e2224c85": {
+		"ID_": "8df3b846-0df4-4150-a73c-3386e2224c85",
+		"Name": "map_areadiscovered_tiger_restaurant",
+		"PersistentBoolId": "AD_LYNX_RESTAURANT"
+	},"8df3b846-0df4-4150-a73c-3386e2224c86": {
+		"ID_": "8df3b846-0df4-4150-a73c-3386e2224c86",
+		"Name": "map_areadiscovered_gecko_f3_security_room",
+		"PersistentBoolId": "AD_LYNX_SECURITY"
+	},"8df3b846-0df4-4150-a73c-3386e2224c87": {
+		"ID_": "8df3b846-0df4-4150-a73c-3386e2224c87",
+		"Name": "map_areadiscovered_gecko_b2_maintenance",
+		"PersistentBoolId": "AD_LYNX_MAINTENANCE"
+	},"8df3b846-0df4-4150-a73c-3386e2224c88": {
+		"ID_": "8df3b846-0df4-4150-a73c-3386e2224c88",
+		"Name": "map_areadiscovered_gecko_f1_storage",
+		"PersistentBoolId": "AD_LYNX_STORAGE"
+	}
 }

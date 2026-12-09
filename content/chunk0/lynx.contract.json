@@ -204,7 +204,7 @@
                                             }
                                         }
                                     },
-                                    "Transition": "Failure"
+                                    "Transition": "TargetPicked"
                                 },
                                 {
                                     "Transition": "TargetPicked"
