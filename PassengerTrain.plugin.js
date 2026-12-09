@@ -697,8 +697,94 @@ const featChallenges = [
    ]
 
 const discoveryChallenges = [
- {
-				Id: "32a361a2-df5e-43e4-b009-d417cbabb1ac",
+  {
+                    "Id": "7c383e7c-07e9-4ffa-a0f2-e54d5885a19b",
+                    "Name": "UI_CHALLENGES_TRAPPED_MASTER_OF_DISGUISE_NAME",
+                    "ImageName": "images/challenges/profile_challenges/generic_location_47_chameleon.jpg",
+                    "Description": "UI_CHALLENGES_TRAPPED_MASTER_OF_DISGUISE_DESC",
+                    "Rewards": {
+                        "MasteryXP": 2000
+                    },
+                    "Drops": [],
+                    "IsPlayable": true,
+                    "IsLocked": false,
+                    "HideProgression": false,
+                    "CategoryName": "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_EXPLORATION",
+                    "Icon": "challenge_category_discovery",
+                    "LocationId": "LOCATION_TRAPPED_LYNX",
+                    "ParentLocationId": "LOCATION_PARENT_TRAPPED",
+                    "Type": "location",
+                    "DifficultyLevels": [],
+                    "OrderIndex": 10000,
+                    "XpModifier": {},
+                    "RuntimeType": "Hit",
+                    "Definition": {
+                        "Constants": {
+                            "EligibleDisguises": [
+                                "653ad7d6-7d5d-4554-9551-7573be7205be",
+                                "c3239200-0f56-4b45-9be5-e514bdf59d26",
+                                "e222cc14-8d48-42de-9af6-1b745dbb3614",
+                                "dcfb6a53-f3fa-44c0-bae1-23e34e8e0768",
+                                "eb15e523-713f-41ba-ad67-d33b02de43c6"
+                            ]
+                        },
+                        "Context": {
+                            "DisguiseEquipped": []
+                        },
+                        "ContextListeners": {
+                            "DisguiseEquipped": {
+                                "count": "($.DisguiseEquipped).Count",
+                                "total": "($.EligibleDisguises).Count",
+                                "type": "challengecounter"
+                            }
+                        },
+                        "Scope": "profile",
+                        "States": {
+                            "Start": {
+                                "Disguise": [
+                                    {
+                                        "Condition": {
+                                            "$any": {
+                                                "?": {
+                                                    "$eq": ["$.#", "$Value"]
+                                                },
+                                                "in": "$.EligibleDisguises"
+                                            }
+                                        },
+                                        "Actions": {
+                                            "$pushunique": [
+                                                "DisguiseEquipped",
+                                                "$Value"
+                                            ]
+                                        }
+                                    },
+                                    {
+                                        "Condition": {
+                                            "$all": {
+                                                "?": {
+                                                    "$any": {
+                                                        "?": {
+                                                            "$eq": [
+                                                                "$.#",
+                                                                "$.##"
+                                                            ]
+                                                        },
+                                                        "in": "$.DisguiseEquipped"
+                                                    }
+                                                },
+                                                "in": "$.EligibleDisguises"
+                                            }
+                                        },
+                                        "Transition": "Success"
+                                    }
+                                ]
+                            }
+                        }
+                    },
+                    "Tags": ["story", "medium", "discovery"]
+                },
+                {
+				Id: "32a361a2-df5e-43e4-b009-d417cbabb1ab",
 				Name: "UI_CHALLENGES_LYNX_AREA_DISCOVERED_NAME",
 				ImageName:
 					"images/ruddy/background_lynx.jpg",
@@ -1430,6 +1516,26 @@ module.exports = function PassengerTrainPlugin(controller) {
             "h3"
         )
     }
+
+// Add area discovered persistentBools to AreaMap
+			const persistentBools = [
+				"8df3b846-0df4-4150-a73c-3386e2224c80",
+                "8df3b846-0df4-4150-a73c-3386e2224c81",
+                "8df3b846-0df4-4150-a73c-3386e2224c82",
+                "8df3b846-0df4-4150-a73c-3386e2224c83",
+                "8df3b846-0df4-4150-a73c-3386e2224c84",
+                "8df3b846-0df4-4150-a73c-3386e2224c85",
+                "8df3b846-0df4-4150-a73c-3386e2224c86",
+                "8df3b846-0df4-4150-a73c-3386e2224c87",
+                "8df3b846-0df4-4150-a73c-3386e2224c88"
+			]
+
+			// area discovered challenge UUID
+			persistentBools.forEach(
+				(bool) =>
+					(controller.configManager.configs["AreaMap"][bool] =
+						"32a361a2-df5e-43e4-b009-d417cbabb1ab")
+			)
 
     controller.masteryService.rebuildDropIndexes("h3")
 			defaultSuits["LOCATION_TRAPPED_LYNX"] =
